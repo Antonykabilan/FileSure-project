@@ -19,5 +19,6 @@
 
 ## Links
 
-- **GitHub Repository**: *Pending creation (`FileSure-project`, public)*
-- **Vercel Live URL**: *Pending deployment*
+- **GitHub Repository**: https://github.com/Antonykabilan/FileSure-project (Public)
+- **Vercel Live URL**: https://filesure-project-ten.vercel.app
+- **Vercel Project Dashboard**: https://vercel.com/antonykabilans-projects/filesure-project
